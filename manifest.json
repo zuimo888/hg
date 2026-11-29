@@ -3,6 +3,13 @@
   "description": "HGhub HPP 1.0 单文件插件订阅合集：XVideos、AcFun、国内传媒合集。导入前请对照各插件内的支持状态；成人内容需在设置中开启后可见。",
   "plugins": [
     {
+      "id": "hghub.huangguo",
+      "name": "黄果短剧",
+      "version": "1.0.1",
+      "description": "主站 + 发布页镜像线路，短剧/漫剧浏览、搜索与 HLS 播放。",
+      "url": "https://raw.githubusercontent.com/brady2037/hghub-plugin/refs/heads/main/huanguo-source.js"
+    },
+    {
       "id": "xvideos.hpp",
       "name": "XVideos",
       "version": "1.0.0",
