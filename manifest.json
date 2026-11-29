@@ -23,13 +23,13 @@
       "description": "国内传媒合集：17 个传媒分区（顶层）、搜索、详情与 HLS 播放解析。",
       "url": "tianmei.js"
     },
-    {
-       "id": "pornhub",
-      "name": "p站",
+   {
+      "id": "pornhub",
+      "name": "Pornhub",
       "version": "1.0.0",
-      "description": "p站",
-      "url": "pornhub.js"
-    }
+      "url": "pornhub.js",
+      "description": "Pornhub：分类、搜索、详情与 HLS 播放。"
+    },
   ]
   
 }
