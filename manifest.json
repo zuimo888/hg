@@ -1,0 +1,27 @@
+{
+  "name": "宝宝的几个源",
+  "description": "HGhub HPP 1.0 单文件插件订阅合集：XVideos、AcFun、国内传媒合集。导入前请对照各插件内的支持状态；成人内容需在设置中开启后可见。",
+  "plugins": [
+    {
+      "id": "xvideos.hpp",
+      "name": "XVideos",
+      "version": "1.0.0",
+      "description": "XVideos 数据源：首页推荐、分类（38 个中文分类 + 「最佳影片」大分类）、搜索、详情与播放解析（HLS / MP4）。",
+      "url": "xvideos.js"
+    },
+    {
+      "id": "acfun.hpp",
+      "name": "AcFun",
+      "version": "1.0.0",
+      "description": "AcFun 数据源：分区导航、分区榜单、搜索、详情与分P播放解析（HLS 1080p60 → 360p）。",
+      "url": "acfun.js"
+    },
+    {
+      "id": "tianmei.hpp",
+      "name": "国内传媒合集",
+      "version": "1.0.0",
+      "description": "国内传媒合集：17 个传媒分区（顶层）、搜索、详情与 HLS 播放解析。",
+      "url": "tianmei.js"
+    }
+  ]
+}
