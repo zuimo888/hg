@@ -1,5 +1,5 @@
 {
-  "name": "宝宝的几个源",
+  "name": "zuimo的几个源",
   "description": "HGhub HPP 1.0 单文件插件订阅合集：XVideos、AcFun、国内传媒合集。导入前请对照各插件内的支持状态；成人内容需在设置中开启后可见。",
   "plugins": [
     {
@@ -27,8 +27,8 @@
       "id": "pornhub",
       "name": "Pornhub",
       "version": "1.0.1",
-      "url": "pornhub.js",
-      "description": "Pornhub：分类、搜索、详情与 HLS 播放。"
+      "description": "Pornhub：分类、搜索、详情与 HLS 播放。",
+        "url": "pornhub.js"
     }
   ]
 }
