@@ -1,5 +1,5 @@
 export const meta = {
-  id: 'pornhub.hpp',
+  id: 'pornhub',
   name: 'Pornhub',
   version: '1.0.0',
   protocol: 1,
