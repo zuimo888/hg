@@ -1,7 +1,7 @@
 export const meta = {
   id: 'pornhub.hpp',
   name: 'Pornhub',
-  version: '1.0.1',
+  version: '1.0.0',
   protocol: 1,
   description: 'Pornhub：分类、搜索、详情与 HLS 播放。',
   author: 'community',
